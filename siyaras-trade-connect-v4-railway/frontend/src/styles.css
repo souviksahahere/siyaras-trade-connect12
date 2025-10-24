@@ -1,0 +1,12 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f8f4;color:#0b3d0b}
+.header{background:#e8f5e9;padding:12px 16px;border-bottom:2px solid #c8e6c9}
+.header h1{margin:0;color:#1b5e20}
+.tag{margin:4px 0 0;color:#2e7d32}
+.container{padding:16px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+select,input[type=checkbox]{margin-left:6px}
+button{background:#2e7d32;color:white;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #e0e0e0;padding:8px;text-align:left}
+thead th{background:#c8e6c9}
+a{color:#1b5e20}
